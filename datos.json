@@ -1,5 +1,5 @@
 {
-  "actualizadoEl": "2026-12-04T07:43:48.322Z",
+  "actualizadoEl": "2026-12-04T16:50:52.553Z",
   "total": 1331,
   "productos": [
     {
@@ -6464,7 +6464,7 @@
       "handle": "ce-hsenontrol-para-frikko-aire-acondicionado",
       "url": "https://controlexpert.com.mx/products/ce-hsenontrol-para-frikko-aire-acondicionado",
       "precio": 100,
-      "disponible": false,
+      "disponible": true,
       "stock": null,
       "imagen": "https://cdn.shopify.com/s/files/1/0705/5776/1752/files/CE-HSEN_1.jpg?v=1749058319",
       "tipo": "Control Remoto",
