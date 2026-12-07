@@ -1,5 +1,5 @@
 {
-  "actualizadoEl": "2026-12-06T23:14:30.881Z",
+  "actualizadoEl": "2026-12-07T07:44:57.221Z",
   "total": 1331,
   "productos": [
     {
@@ -612,7 +612,7 @@
       "handle": "lego-set-de-construccion-para-adultos-ideas-21342-coleccion-de-insectos-1111-piezas",
       "url": "https://controlexpert.com.mx/products/lego-set-de-construccion-para-adultos-ideas-21342-coleccion-de-insectos-1111-piezas",
       "precio": 2289,
-      "disponible": false,
+      "disponible": true,
       "stock": null,
       "imagen": "https://cdn.shopify.com/s/files/1/0705/5776/1752/files/LEGO21342.jpg?v=1780513709",
       "tipo": "",
