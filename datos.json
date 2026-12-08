@@ -1,5 +1,5 @@
 {
-  "actualizadoEl": "2026-12-07T21:41:07.251Z",
+  "actualizadoEl": "2026-12-08T07:31:46.189Z",
   "total": 1331,
   "productos": [
     {
@@ -810,7 +810,7 @@
       "handle": "soporte-fijo-para-pantalla-de-40-a-80-ajustable-alta-resistencia-incluye-antena-hd",
       "url": "https://controlexpert.com.mx/products/soporte-fijo-para-pantalla-de-40-a-80-ajustable-alta-resistencia-incluye-antena-hd",
       "precio": 199,
-      "disponible": true,
+      "disponible": false,
       "stock": null,
       "imagen": "https://cdn.shopify.com/s/files/1/0705/5776/1752/files/CE-AT4080_1.jpg?v=1776815953",
       "tipo": "",
