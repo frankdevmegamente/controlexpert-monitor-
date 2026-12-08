@@ -1,5 +1,5 @@
 {
-  "actualizadoEl": "2026-12-08T07:31:46.189Z",
+  "actualizadoEl": "2026-12-08T20:13:56.621Z",
   "total": 1331,
   "productos": [
     {
@@ -1019,7 +1019,7 @@
       "handle": "power-bank-flow-series-20-000mah-35w-carga-rapida-con-cables-integrados-y-pantalla-digital",
       "url": "https://controlexpert.com.mx/products/power-bank-flow-series-20-000mah-35w-carga-rapida-con-cables-integrados-y-pantalla-digital",
       "precio": 499,
-      "disponible": true,
+      "disponible": false,
       "stock": null,
       "imagen": "https://cdn.shopify.com/s/files/1/0705/5776/1752/files/CE-PB20_render.jpg?v=1775591296",
       "tipo": "",
@@ -1085,7 +1085,7 @@
       "handle": "amazon-echo-dot-5th-gen-alexa-parlante-inteligente-negro",
       "url": "https://controlexpert.com.mx/products/amazon-echo-dot-5th-gen-alexa-parlante-inteligente-negro",
       "precio": 1199,
-      "disponible": true,
+      "disponible": false,
       "stock": null,
       "imagen": "https://cdn.shopify.com/s/files/1/0705/5776/1752/files/ECHO-DOT.jpg?v=1772053790",
       "tipo": "",
@@ -13317,7 +13317,7 @@
       "handle": "ce-1004able-de-audio-a-rca-3-5-mm-a-rca",
       "url": "https://controlexpert.com.mx/products/ce-1004able-de-audio-a-rca-3-5-mm-a-rca",
       "precio": 49,
-      "disponible": true,
+      "disponible": false,
       "stock": null,
       "imagen": "https://cdn.shopify.com/s/files/1/0705/5776/1752/files/CabledeAudioyVideo3.5mmaRCA1004_5.jpg?v=1752172726",
       "tipo": "Cables",
