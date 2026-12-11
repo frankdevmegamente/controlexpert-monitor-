@@ -1,7 +1,40 @@
 {
-  "actualizadoEl": "2026-12-11T03:14:16.389Z",
-  "total": 1331,
+  "actualizadoEl": "2026-12-11T20:41:25.373Z",
+  "total": 1334,
   "productos": [
+    {
+      "titulo": "Cargador de carga rápida GaN 50W con 3 puertos USB",
+      "handle": "cargador-de-carga-rapida-gan-50w-con-3-puertos-usb",
+      "url": "https://controlexpert.com.mx/products/cargador-de-carga-rapida-gan-50w-con-3-puertos-usb",
+      "precio": 399,
+      "disponible": true,
+      "stock": null,
+      "imagen": "https://cdn.shopify.com/s/files/1/0705/5776/1752/files/CE-C50WW_1.jpg?v=1797014085",
+      "tipo": "",
+      "vendor": "Control Expert MX"
+    },
+    {
+      "titulo": "Soporte móvil para celular con brazo ajustable y rotación 360°",
+      "handle": "soporte-movil-para-celular-con-brazo-ajustable-y-rotacion-360",
+      "url": "https://controlexpert.com.mx/products/soporte-movil-para-celular-con-brazo-ajustable-y-rotacion-360",
+      "precio": 200,
+      "disponible": true,
+      "stock": null,
+      "imagen": "https://cdn.shopify.com/s/files/1/0705/5776/1752/files/CE-PCEL2_1.jpg?v=1797013398",
+      "tipo": "",
+      "vendor": "Control Expert MX"
+    },
+    {
+      "titulo": "Soporte móvil para celular con ventosa y rotación 360°",
+      "handle": "soporte-movil-para-celular-con-ventosa-y-rotacion-360",
+      "url": "https://controlexpert.com.mx/products/soporte-movil-para-celular-con-ventosa-y-rotacion-360",
+      "precio": 200,
+      "disponible": true,
+      "stock": null,
+      "imagen": "https://cdn.shopify.com/s/files/1/0705/5776/1752/files/CE-SCEL01_2.jpg?v=1797011332",
+      "tipo": "",
+      "vendor": "Control Expert MX"
+    },
     {
       "titulo": "TELEFONO DOBLE INALAMBRICO CON IDENTIFICACOR DE LLAMADAS CONTROL EXPERT",
       "handle": "telefono-doble-inalambrico-con-identificacor-de-llamadas-control-expert",
@@ -1180,13 +1213,13 @@
       "vendor": "Control Expert MX"
     },
     {
-      "titulo": "Adaptador Inalámbrico 2 en 1 para CarPlay y Android Auto Convierte tu coche de cable a Bluetooth/Wi-Fi",
+      "titulo": "Adaptador inalámbrico CarPlay y Android Auto 2 en 1",
       "handle": "adaptador-inalambrico-2-en-1-para-carplay-y-android-auto-convierte-tu-coche-de-cable-a-bluetooth-wi-fi",
       "url": "https://controlexpert.com.mx/products/adaptador-inalambrico-2-en-1-para-carplay-y-android-auto-convierte-tu-coche-de-cable-a-bluetooth-wi-fi",
       "precio": 499,
       "disponible": true,
       "stock": null,
-      "imagen": "https://cdn.shopify.com/s/files/1/0705/5776/1752/files/CE-APLAYBK.jpg?v=1772063084",
+      "imagen": "https://cdn.shopify.com/s/files/1/0705/5776/1752/files/CE-APLAYBK_0000_CE-APLAYBK_copia.jpg?v=1772063084",
       "tipo": "",
       "vendor": "Control Expert MX"
     },
@@ -1202,7 +1235,7 @@
       "vendor": "Control Expert MX"
     },
     {
-      "titulo": "Scooter Xr Gotrax 250w 25km/h Xr Advance",
+      "titulo": "Patín eléctrico plegable GOTRAX con pantalla digital LED",
       "handle": "scooter-xr-gotrax-250w-25km-h-xr-advance",
       "url": "https://controlexpert.com.mx/products/scooter-xr-gotrax-250w-25km-h-xr-advance",
       "precio": 6199,
@@ -3303,7 +3336,7 @@
       "vendor": "Control Expert"
     },
     {
-      "titulo": "Cargador USB 65W con 3 Puertos, Entrada Tipo Turbo Portátil para Viajar",
+      "titulo": "Turbo cargador de carga rápida 65W con 3 puertos",
       "handle": "ce-c65pdbargador-usb-65won-3-puertos-entrada-tipo-turbo-portatil-para-viajar",
       "url": "https://controlexpert.com.mx/products/ce-c65pdbargador-usb-65won-3-puertos-entrada-tipo-turbo-portatil-para-viajar",
       "precio": 399,
@@ -4535,7 +4568,7 @@
       "vendor": "Control Expert"
     },
     {
-      "titulo": "Turbo Cargador Dual para Auto",
+      "titulo": "Turbo cargador dual para auto 38W",
       "handle": "ce-pic6b-turboargador-dual-negro-para-auto",
       "url": "https://controlexpert.com.mx/products/ce-pic6b-turboargador-dual-negro-para-auto",
       "precio": 119,
@@ -12983,7 +13016,7 @@
       "vendor": "Samsung"
     },
     {
-      "titulo": "Eliminador Universal Para Laptop",
+      "titulo": "Cargador universal para laptop con voltaje ajustable",
       "handle": "ce-ac100-eliminador-universal-para-laptop",
       "url": "https://controlexpert.com.mx/products/ce-ac100-eliminador-universal-para-laptop",
       "precio": 249,
