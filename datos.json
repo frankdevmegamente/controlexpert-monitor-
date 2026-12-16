@@ -1,5 +1,5 @@
 {
-  "actualizadoEl": "2026-12-15T04:54:27.478Z",
+  "actualizadoEl": "2026-12-16T01:00:01.674Z",
   "total": 1334,
   "productos": [
     {
@@ -238,7 +238,7 @@
       "handle": "control-remoto-universal-para-tv-y-smart-tv-control-expert-ce-n4x4",
       "url": "https://controlexpert.com.mx/products/control-remoto-universal-para-tv-y-smart-tv-control-expert-ce-n4x4",
       "precio": 100,
-      "disponible": true,
+      "disponible": false,
       "stock": null,
       "imagen": "https://cdn.shopify.com/s/files/1/0705/5776/1752/files/CE-N4X4_2.jpg?v=1784072391",
       "tipo": "",
@@ -13218,7 +13218,7 @@
       "handle": "ce-vl3-velas-de-luz-led-de-pila",
       "url": "https://controlexpert.com.mx/products/ce-vl3-velas-de-luz-led-de-pila",
       "precio": 79,
-      "disponible": true,
+      "disponible": false,
       "stock": null,
       "imagen": "https://cdn.shopify.com/s/files/1/0705/5776/1752/files/CE-VL3_8.jpg?v=1749059718",
       "tipo": "Hogar",
