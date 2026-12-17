@@ -1,5 +1,5 @@
 {
-  "actualizadoEl": "2026-12-17T16:25:55.764Z",
+  "actualizadoEl": "2026-12-17T21:05:01.020Z",
   "total": 1334,
   "productos": [
     {
@@ -4506,7 +4506,7 @@
       "handle": "ce-u4xontrol-universal-4-en-1-premium",
       "url": "https://controlexpert.com.mx/products/ce-u4xontrol-universal-4-en-1-premium",
       "precio": 100,
-      "disponible": true,
+      "disponible": false,
       "stock": null,
       "imagen": "https://cdn.shopify.com/s/files/1/0705/5776/1752/files/CE-U4X_3.jpg?v=1749057838",
       "tipo": "Control Remoto",
