@@ -1,5 +1,5 @@
 {
-  "actualizadoEl": "2026-12-18T14:56:20.872Z",
+  "actualizadoEl": "2026-12-18T19:38:52.767Z",
   "total": 1334,
   "productos": [
     {
@@ -3494,7 +3494,7 @@
       "handle": "ce-b9v-pila-9varbon-de-larga-duracion",
       "url": "https://controlexpert.com.mx/products/ce-b9v-pila-9varbon-de-larga-duracion",
       "precio": 79,
-      "disponible": true,
+      "disponible": false,
       "stock": null,
       "imagen": "https://cdn.shopify.com/s/files/1/0705/5776/1752/files/6F22_1.jpg?v=1749057616",
       "tipo": "Hogar",
