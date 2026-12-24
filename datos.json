@@ -1,5 +1,5 @@
 {
-  "actualizadoEl": "2026-12-24T10:03:20.733Z",
+  "actualizadoEl": "2026-12-24T17:37:56.758Z",
   "total": 1335,
   "productos": [
     {
@@ -579,7 +579,7 @@
       "handle": "lego-jurassic-park-dilophosaurus-embush-76958-juego-de-juguetes-de-construccion-para-jurassic-park-30-aniversario-juguete-de-dinosaurio-con-figura-de-dino-y-juguete-de-coche-jeep-idea-de-regalo-para-nietos-y-ninos-a-partir-de-6-anos",
       "url": "https://controlexpert.com.mx/products/lego-jurassic-park-dilophosaurus-embush-76958-juego-de-juguetes-de-construccion-para-jurassic-park-30-aniversario-juguete-de-dinosaurio-con-figura-de-dino-y-juguete-de-coche-jeep-idea-de-regalo-para-nietos-y-ninos-a-partir-de-6-anos",
       "precio": 650,
-      "disponible": true,
+      "disponible": false,
       "stock": null,
       "imagen": "https://cdn.shopify.com/s/files/1/0705/5776/1752/files/LEGO76958.jpg?v=1780516270",
       "tipo": "",
@@ -4429,7 +4429,7 @@
       "handle": "ce-at203-antena-digital-para-interiores",
       "url": "https://controlexpert.com.mx/products/ce-at203-antena-digital-para-interiores",
       "precio": 149,
-      "disponible": true,
+      "disponible": false,
       "stock": null,
       "imagen": "https://cdn.shopify.com/s/files/1/0705/5776/1752/files/AntenadeAltaDefinicionconAmplificadorAT203A_8.jpg?v=1752164252",
       "tipo": "Antenas",
