@@ -1,7 +1,18 @@
 {
-  "actualizadoEl": "2026-12-23T21:12:45.597Z",
-  "total": 1334,
+  "actualizadoEl": "2026-12-24T02:22:04.012Z",
+  "total": 1335,
   "productos": [
+    {
+      "titulo": "Flores Armables Caja Misteriosa",
+      "handle": "flores-armables-caja-misteriosa",
+      "url": "https://controlexpert.com.mx/products/flores-armables-caja-misteriosa",
+      "precio": 100,
+      "disponible": true,
+      "stock": null,
+      "imagen": "https://cdn.shopify.com/s/files/1/0705/5776/1752/files/CE-MBLF8_1.jpg?v=1798071953",
+      "tipo": "",
+      "vendor": "Control Expert MX"
+    },
     {
       "titulo": "Cargador de carga rápida GaN 50W con 3 puertos USB",
       "handle": "cargador-de-carga-rapida-gan-50w-con-3-puertos-usb",
