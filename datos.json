@@ -1,5 +1,5 @@
 {
-  "actualizadoEl": "2026-12-24T22:42:23.822Z",
+  "actualizadoEl": "2026-12-25T02:58:07.188Z",
   "total": 1335,
   "productos": [
     {
@@ -414,7 +414,7 @@
       "handle": "lego-friends-aventura-en-el-parque-felino-set-con-animales-de-juguete-42612",
       "url": "https://controlexpert.com.mx/products/lego-friends-aventura-en-el-parque-felino-set-con-animales-de-juguete-42612",
       "precio": 370,
-      "disponible": true,
+      "disponible": false,
       "stock": null,
       "imagen": "https://cdn.shopify.com/s/files/1/0705/5776/1752/files/LEGO42612.jpg?v=1781556992",
       "tipo": "",
@@ -656,7 +656,7 @@
       "handle": "lego-set-de-construccion-para-adultos-ideas-21342-coleccion-de-insectos-1111-piezas",
       "url": "https://controlexpert.com.mx/products/lego-set-de-construccion-para-adultos-ideas-21342-coleccion-de-insectos-1111-piezas",
       "precio": 1150,
-      "disponible": true,
+      "disponible": false,
       "stock": null,
       "imagen": "https://cdn.shopify.com/s/files/1/0705/5776/1752/files/LEGO21342.jpg?v=1780513709",
       "tipo": "",
