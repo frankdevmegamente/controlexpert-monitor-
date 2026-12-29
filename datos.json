@@ -1,5 +1,5 @@
 {
-  "actualizadoEl": "2026-12-29T17:04:59.664Z",
+  "actualizadoEl": "2026-12-29T23:24:12.816Z",
   "total": 1335,
   "productos": [
     {
@@ -139,7 +139,7 @@
       "handle": "ontrol-remoto-original-universal-megacable-xview-urc-2030-compatible-con-cajas-xview-y-tv",
       "url": "https://controlexpert.com.mx/products/ontrol-remoto-original-universal-megacable-xview-urc-2030-compatible-con-cajas-xview-y-tv",
       "precio": 199,
-      "disponible": true,
+      "disponible": false,
       "stock": null,
       "imagen": "https://cdn.shopify.com/s/files/1/0705/5776/1752/files/2-XVIEW_3.jpg?v=1784574184",
       "tipo": "",
@@ -1338,7 +1338,7 @@
       "handle": "ssk-ssd-portatil-de-500-gb-hasta-2000-mb-s-unidades-externas-de-estado-solido-disco-duro-externo-usb-3-2-gen2x2-nvme",
       "url": "https://controlexpert.com.mx/products/ssk-ssd-portatil-de-500-gb-hasta-2000-mb-s-unidades-externas-de-estado-solido-disco-duro-externo-usb-3-2-gen2x2-nvme",
       "precio": 1299,
-      "disponible": true,
+      "disponible": false,
       "stock": null,
       "imagen": "https://cdn.shopify.com/s/files/1/0705/5776/1752/files/SD600_500G_0000_Capa_1.jpg?v=1768949241",
       "tipo": "",
